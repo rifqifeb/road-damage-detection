@@ -1,0 +1,11 @@
+# Ignore AI model weights and large files
+*.pt
+*.pth
+*.onnx
+
+# Ignore MacOS/Windows system files
+.DS_Store
+Thumbs.db
+
+# (The sub-folders laravel-app/ and ai-service/ 
+# already have their own .gitignore files to block vendor, node_modules, venv, and .env)

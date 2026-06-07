@@ -35,7 +35,7 @@ road-damage-system/
 cd ai-service
 
 # Create virtual environment
-python -m venv venv
+py -m venv venv
 
 # Activate (Windows)
 venv\Scripts\activate
